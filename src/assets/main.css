@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wegs-bg: #0a0a0a;
+  --color-wegs-surface: #161413;
+  --color-wegs-surface-elevated: #211e1c;
+  --color-wegs-border: #2e2926;
+  --color-wegs-text: #f5f1f0;
+  --color-wegs-muted: #a89f9b;
+  --color-wegs-accent: #d98a3c;
+  --color-wegs-accent-hover: #e59b50;
+
+  --font-display: 'Fredoka', ui-rounded, system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-wegs-bg);
+    color: var(--color-wegs-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
